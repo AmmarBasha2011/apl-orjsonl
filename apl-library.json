@@ -1,0 +1,20 @@
+{
+  "name": "orjsonl",
+  "package": "orjsonl",
+  "version": "1.0.0",
+  "title": "مكتبة orjsonl — مكتبة orjsonl للغة APL للغة APL",
+  "description": "مكتبة orjsonl للغة APL. كلمات عربية للغة APL تلف حزمة orjsonl.",
+  "entry": "orjsonl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "orjsonl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "orjsonl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-orjsonl"
+}
