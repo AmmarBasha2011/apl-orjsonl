@@ -3,7 +3,7 @@
  "package": "orjsonl",
  "version": "1.0.0",
  "title": "مكتبة orjsonl للغة APL",
- "description": "مكتبة orjsonl للغة APL. كلمات عربية للغة APL تلف حزمة orjsonl.",
+ "description": "قراءة ملفات jsonl وكتابتها بسرعة بأسماء عربية: التدفّق والإلحاق والتحويل.",
  "entry": "orjsonl_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
